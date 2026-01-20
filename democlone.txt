@@ -1,0 +1,1 @@
+this file has the command to clone the remote repository to the local machine
